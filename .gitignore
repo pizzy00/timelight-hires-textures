@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+out/
+public_release/
+*.zip
+*.tar
+*.tmp
+.DS_Store
+Thumbs.db
