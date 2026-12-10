@@ -68,7 +68,7 @@ KlsTerrain4K.mod
 - [`media/`](media/): Public showcase imagery (`cover.jpg`, `side_by_side.png`, `swipe.gif`).
 - [`tools/mesh_uv_fix/`](tools/mesh_uv_fix/): Open-source Ogre3D `.mesh` UV-stretch auditor (`audit_mesh_uv_stretch.py`) and byte-exact in-place UV/tangent repair tool (`build_mesh_uv_fix.py`).
 - [`tools/release_qa/`](tools/release_qa/): Release metadata writer and multi-pack QA verifier (`prepare_public_release.py`) that checks DDS headers, full mipmap chains, `.mesh` headers, cross-pack zero-overlap, and text hygiene.
-- [`terrain4k/`](terrain4k/): Placeholder directory for the `TimeLight True 4K Terrain [MeitouClient Only]` C# code-mod and terrain shader source (sync pending).
+- [`terrain4k/`](terrain4k/): Open-source C# code mod (`KlsTerrain4K.dll`, MeitouClient API 4, `net11.0`) for `TimeLight True 4K Terrain [MeitouClient Only]`, including native Settings UI and live `MaterialCache` controls.
 
 *(Note: No copyrighted Kenshi game textures or meshes are committed to this repository; large binary asset packs are distributed via Steam Workshop and release archives.)*
 

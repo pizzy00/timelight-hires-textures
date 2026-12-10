@@ -1,0 +1,9 @@
+{
+  "id": "kls-terrain-4k",
+  "name": "TimeLight True 4K Terrain",
+  "apiVersion": 4,
+  "entry": "KlsTerrain4K.Terrain4KEntry",
+  "assemblies": ["KlsTerrain4K.dll"],
+  "version": "1.0.0",
+  "gameVersion": ">=0.27.0 <0.28.0"
+}
