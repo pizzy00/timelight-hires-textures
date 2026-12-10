@@ -21,11 +21,11 @@ Every texture pack is encoded cleanly as native DX9 DDS (`DXT1` / `DXT5`) with f
 
 | Pack / Module | Mod Folder & Plugin | Engine Support | Files & Assets | Unpacked Size | Steam Workshop |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **TimeLight Hi-Res World & Terrain Textures** | `KlsHiResTextures` (`KlsHiResTextures.mod`) | Kenshi & MeitouClient | 766 files (764 DDS) | 5.673 GB (5,808.7 MB) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id={ID_WORLD}) |
-| **TimeLight Hi-Res Characters, Armor & Creatures** | `KlsHiResCharacters` (`KlsHiResCharacters.mod`) | Kenshi & MeitouClient | 284 files (281 DDS, 1 PNG) | 3.161 GB (3,237.2 MB) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id={ID_CHARACTERS}) |
-| **TimeLight Hi-Res Towns, Atlases & Props** | `KlsHiResGapCloser` (`KlsHiResGapCloser.mod`) | Kenshi & MeitouClient | 606 files (599 DDS, 5 PNG) | 5.39 GB (5,519.5 MB) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id={ID_TOWNS}) |
-| **TimeLight Stretched UV Mesh Fix** | `KlsMeshUvFix` (`KlsMeshUvFix.mod`) | Kenshi & MeitouClient | 158 files (156 `.mesh`) | 0.2 GB (204.6 MB / 100.3 MB zip) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id={ID_MESHUVFIX}) |
-| **TimeLight True 4K Terrain** *(Optional Addon)* | `KlsTerrain4K` (`KlsTerrain4K.mod`) | **MeitouClient Only** | 299 files (295 DDS) | 4.833 GB (4,949.4 MB) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id={ID_TERRAIN4K}) |
+| **TimeLight Hi-Res World & Terrain Textures** | `KlsHiResTextures` (`KlsHiResTextures.mod`) | Kenshi & MeitouClient | 766 files (764 DDS) | 5.673 GB (5,808.7 MB) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=https://steamcommunity.com/sharedfiles/filedetails/?id=3854059085) |
+| **TimeLight Hi-Res Characters, Armor & Creatures** | `KlsHiResCharacters` (`KlsHiResCharacters.mod`) | Kenshi & MeitouClient | 284 files (281 DDS, 1 PNG) | 3.161 GB (3,237.2 MB) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=https://steamcommunity.com/sharedfiles/filedetails/?id=3854059124) |
+| **TimeLight Hi-Res Towns, Atlases & Props** | `KlsHiResGapCloser` (`KlsHiResGapCloser.mod`) | Kenshi & MeitouClient | 606 files (599 DDS, 5 PNG) | 5.39 GB (5,519.5 MB) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=https://steamcommunity.com/sharedfiles/filedetails/?id=3854059176) |
+| **TimeLight Stretched UV Mesh Fix** | `KlsMeshUvFix` (`KlsMeshUvFix.mod`) | Kenshi & MeitouClient | 158 files (156 `.mesh`) | 0.2 GB (204.6 MB / 100.3 MB zip) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=https://steamcommunity.com/sharedfiles/filedetails/?id=3854059225) |
+| **TimeLight True 4K Terrain** *(Optional Addon)* | `KlsTerrain4K` (`KlsTerrain4K.mod`) | **MeitouClient Only** | 299 files (295 DDS) | 4.833 GB (4,949.4 MB) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=https://steamcommunity.com/sharedfiles/filedetails/?id=3854059269) |
 
 ### Module Details
 
