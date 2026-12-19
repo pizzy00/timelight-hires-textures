@@ -21,11 +21,11 @@ Every texture pack is encoded cleanly as native DX9 DDS (`DXT1` / `DXT5`) with f
 
 | Pack / Module | Mod Folder & Plugin | Engine Support | Files & Assets | Unpacked Size | Steam Workshop |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **TimeLight Hi-Res World & Terrain Textures** | `KlsHiResTextures` (`KlsHiResTextures.mod`) | Kenshi & MeitouClient | 766 files (764 DDS) | 5.673 GB (5,808.7 MB) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=https://steamcommunity.com/sharedfiles/filedetails/?id=3854059085) |
-| **TimeLight Hi-Res Characters, Armor & Creatures** | `KlsHiResCharacters` (`KlsHiResCharacters.mod`) | Kenshi & MeitouClient | 284 files (281 DDS, 1 PNG) | 3.161 GB (3,237.2 MB) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=https://steamcommunity.com/sharedfiles/filedetails/?id=3854059124) |
-| **TimeLight Hi-Res Towns, Atlases & Props** | `KlsHiResGapCloser` (`KlsHiResGapCloser.mod`) | Kenshi & MeitouClient | 606 files (599 DDS, 5 PNG) | 5.39 GB (5,519.5 MB) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=https://steamcommunity.com/sharedfiles/filedetails/?id=3854059176) |
-| **TimeLight Stretched UV Mesh Fix** | `KlsMeshUvFix` (`KlsMeshUvFix.mod`) | Kenshi & MeitouClient | 158 files (156 `.mesh`) | 0.2 GB (204.6 MB / 100.3 MB zip) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=https://steamcommunity.com/sharedfiles/filedetails/?id=3854059225) |
-| **TimeLight True 4K Terrain** *(Optional Addon)* | `KlsTerrain4K` (`KlsTerrain4K.mod`) | **MeitouClient Only** | 299 files (295 DDS) | 4.833 GB (4,949.4 MB) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=https://steamcommunity.com/sharedfiles/filedetails/?id=3854059269) |
+| **TimeLight Hi-Res World & Terrain Textures** | `KlsHiResTextures` (`KlsHiResTextures.mod`) | Kenshi & MeitouClient | 766 files (764 DDS) | 5.673 GB (5,808.7 MB) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3854059085) |
+| **TimeLight Hi-Res Characters, Armor & Creatures** | `KlsHiResCharacters` (`KlsHiResCharacters.mod`) | Kenshi & MeitouClient | 284 files (281 DDS, 1 PNG) | 3.161 GB (3,237.2 MB) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3854059124) |
+| **TimeLight Hi-Res Towns, Atlases & Props** | `KlsHiResGapCloser` (`KlsHiResGapCloser.mod`) | Kenshi & MeitouClient | 606 files (599 DDS, 5 PNG) | 5.39 GB (5,519.5 MB) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3854059176) |
+| **TimeLight Stretched UV Mesh Fix** | `KlsMeshUvFix` (`KlsMeshUvFix.mod`) | Kenshi & MeitouClient | 158 files (156 `.mesh`) | 0.2 GB (204.6 MB / 100.3 MB zip) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3854059225) |
+| **TimeLight True 4K Terrain** *(Optional Addon)* | `KlsTerrain4K` (`KlsTerrain4K.mod`) | **MeitouClient Only** | 299 files (295 DDS) | 4.833 GB (4,949.4 MB) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3854059269) |
 
 ### Module Details
 
@@ -44,6 +44,23 @@ Every texture pack is encoded cleanly as native DX9 DDS (`DXT1` / `DXT5`) with f
 
 ---
 
+## v1.1.0 Update (Dec 19, 2026: MeitouClient 0.38.0 + Dec 16 Repair Pack)
+
+Download from **[v1.1.0 Releases](https://github.com/pizzy00/timelight-hires-textures/releases/tag/v1.1.0)**:
+
+- **`TimeLight_KlsTerrain4K_CodePatch_v1.0.3.zip` (24.8 KB, MeitouClient 0.38.0 Only):** Lightweight `meitou.json` + DLL update (`gameVersion >=0.32.0 <0.39.0`). Extract over your existing Steam Workshop `3854059269` / `KlsTerrain4K` install without re-downloading the 5.1 GB terrain archive.
+- **Dec 16 Repair Pack (116 Verified Asset Fixes, Kenshi & MeitouClient):**
+  - `TimeLight-SurfaceDetail-beta1.7z.001` through `.006` (6 parts, 148 MB total; download all 6 into one folder and extract `.001` with 7-Zip): 68 enhanced surface detail textures (`KlsSurfaceDetail.mod`). Reassembled SHA-256: `2287383248e3dabebf9520dda7bd4ada883fbaf0563314ab8dfac585e296d484`.
+  - `TimeLight-SurfaceUV-beta1.zip` (4.1 MB): 36 UV-fixed meshes / 16,363 triangles (`KlsSurfaceUV.mod`).
+  - `TimeLight-TileEdges-delta-beta1.zip` (2.5 MB): 12 terrain tile seam edge repairs (`KlsTileEdges.mod`).
+
+### Companion Face Suite (MeitouClient 0.38.0 Only)
+
+- **TimeLight Living Eyes (v0.4.10):** [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3853873201) | [GitHub v0.4.10](https://github.com/pizzy00/timelight-living-eyes/releases/tag/v0.4.10)
+- **TimeLight Eyelashes (v0.1.8):** [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3853873128) | [GitHub v0.1.8](https://github.com/pizzy00/timelight-eyelashes/releases/tag/v0.1.8)
+
+---
+
 ## Recommended Load Order
 
 Enable the modules you want in this order (all four base modules work together with zero file overlap):
@@ -59,6 +76,9 @@ If you are playing on **MeitouClient** and want the optional 4K terrain addon, p
 
 ```text
 KlsTerrain4K.mod
+KlsSurfaceDetail.mod
+KlsSurfaceUV.mod
+KlsTileEdges.mod
 ```
 
 ---
