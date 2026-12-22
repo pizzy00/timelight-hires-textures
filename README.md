@@ -44,6 +44,10 @@ Every texture pack is encoded cleanly as native DX9 DDS (`DXT1` / `DXT5`) with f
 
 ---
 
+## Latest Update: True 4K Terrain v1.0.4 (Dec 22, 2026: MeitouClient 0.43.3)
+
+- **`TimeLight_KlsTerrain4K_CodePatch_v1.0.4.zip` (24.4 KB, MeitouClient 0.43.3 Only):** Updated manifest range to `>=0.32.0 <0.44.0` and verified on official stable **MeitouClient 0.43.3** alongside PZA LEAF. Download from **[terrain4k-v1.0.4](https://github.com/pizzy00/timelight-hires-textures/releases/tag/terrain4k-v1.0.4)** or update via Steam Workshop `3854059269`.
+
 ## v1.1.0 Update (Dec 19, 2026: MeitouClient 0.38.0 + Dec 16 Repair Pack)
 
 Download from **[v1.1.0 Releases](https://github.com/pizzy00/timelight-hires-textures/releases/tag/v1.1.0)**:
@@ -54,10 +58,10 @@ Download from **[v1.1.0 Releases](https://github.com/pizzy00/timelight-hires-tex
   - `TimeLight-SurfaceUV-beta1.zip` (4.1 MB): 36 UV-fixed meshes / 16,363 triangles (`KlsSurfaceUV.mod`).
   - `TimeLight-TileEdges-delta-beta1.zip` (2.5 MB): 12 terrain tile seam edge repairs (`KlsTileEdges.mod`).
 
-### Companion Face Suite (MeitouClient 0.38.0 Only)
+### Companion Face Suite (MeitouClient 0.43.3 Only)
 
-- **TimeLight Living Eyes (v0.4.10):** [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3853873201) | [GitHub v0.4.10](https://github.com/pizzy00/timelight-living-eyes/releases/tag/v0.4.10)
-- **TimeLight Eyelashes (v0.1.8):** [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3853873128) | [GitHub v0.1.8](https://github.com/pizzy00/timelight-eyelashes/releases/tag/v0.1.8)
+- **TimeLight Living Eyes (v0.4.11):** [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3853873201) | [GitHub v0.4.11](https://github.com/pizzy00/timelight-living-eyes/releases/tag/v0.4.11)
+- **TimeLight Eyelashes (v0.1.9):** [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3853873128) | [GitHub v0.1.9](https://github.com/pizzy00/timelight-eyelashes/releases/tag/v0.1.9)
 
 ---
 
